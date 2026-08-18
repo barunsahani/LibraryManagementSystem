@@ -7,11 +7,12 @@ build with java
 # BankManagementSystem
 build with java
 
-
+ 
 #
 
 
 #
 
 
-This things I learned during the internship 
+This things I learned during the internship.It help me to understand what really coding is 
+.
